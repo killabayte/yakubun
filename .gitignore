@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+work/
+*.html
+*.epub
+!examples/tuesday.epub
